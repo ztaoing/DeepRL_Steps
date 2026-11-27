@@ -33,6 +33,12 @@
 * trl  [trl](https://github.com/willccbb/trl)
 * veRL [veRL](https://github.com/volcengine/verl)
 
+# Transformer
+## Loop Transformer
+* [TODO《What Makes Looped Transformers Perform Better Than Non-Recursive Ones》 (arXiv 2510.10089)]()
+  - 核心贡献： 这篇论文从损失景观几何（Loss Landscape Geometry）的视角，理论推导了循环架构优于标准架构的内在机制714。
+  - 关键发现： 研究发现循环注意力机制（Looped-Attn）在损失景观中会诱导出一种向“V型谷（River-V-Valley）”倾斜的归纳偏置。这种几何特性使得模型在训练时能更好地沿着“河流”进行“跨谷跳跃（valley hopping）”，从而比标准模型（倾向于U型谷）更容易收敛，也更能学习到复杂的推理模式
+
 ## 论文关联
 
 * deepspeed-chat [deepspeed-chat](https://github.com/deepspeedai/DeepSpeed/tree/master/blogs/deepspeed-chat)
