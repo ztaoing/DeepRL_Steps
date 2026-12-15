@@ -2,6 +2,7 @@
 
 
 # 观察结果 ≠ 客观事实，而是「观察方式」的产物。
+<b>推荐： AI_Steps </b>: https://github.com/ztaoing/AI_Steps
 ## 强化学习-原理
 
 1. BASIC            【鱼书】深度学习入门-强化学习 [课件及笔记](./BASIC)
