@@ -3,6 +3,13 @@
 
 # 观察结果 ≠ 客观事实，而是「观察方式」的产物。
 <b>推荐： AI_Steps </b>: https://github.com/ztaoing/AI_Steps
+
+# 目录
+- [强化学习-原理](#强化学习-原理)
+- [强化学习-代码实现](#强化学习-代码实现)
+- [论文关联](#论文关联)
+- [RL知识点整理](#RL知识点整理)
+- [强化学习论文](#强化学习论文)
 ## 强化学习-原理
 
 1. BASIC            【鱼书】深度学习入门-强化学习 [课件及笔记](./BASIC)
@@ -15,8 +22,9 @@
 8. easy-rl   [在线地址](https://datawhalechina.github.io/easy-rl/#/)
 9. Mathematical-RL  [【赵世钰】强化学习的数学原理](https://www.bilibili.com/video/BV1sd4y167NS/?）
 10. [RLHF-huggingface](https://huggingface.co/blog/zh/rlhf)
-## 强化学习-代码实现
 
+
+## 强化学习-代码实现
 
 * cleanrl         [原地址](https://github.com/vwxyzjn/cleanrl)
 * joyrl  [入门强化学习的代码生态](https://datawhalechina.github.io/joyrl-book/#/)
@@ -55,6 +63,37 @@
 * [训推不一致](https://github.com/ztaoing/DeepRL_Steps/tree/main/train_code/arxiv_train/13-%E8%AE%AD%E6%8E%A8%E4%B8%8D%E4%B8%80%E8%87%B4)
 
 # 强化学习论文
+## 目录
+- [RL(pass@1)与最大似然估计MLE(pass@k)](#RL(pass@1)与最大似然估计MLE(pass@k))
+- [大道至简](#大道至简)
+- [技巧还是陷阱？](#技巧还是陷阱？)
+- [PPO](#PPO)
+- [DeepSeek及clip](#DeepSeek及clip)
+- [GRPO在机器领域的应用（TODO）](#GRPO在机器领域的应用（TODO）)
+- [(显示/隐式)KL散度](#(显示/隐式)KL散度)
+- [熵（探索）](#熵（探索）)
+- [是否一定要控制熵](#是否一定要控制熵)
+- [稀疏性](#稀疏性)
+- [从幅度(永远≥0)到方向（带正负号）](#从幅度(永远≥0)到方向（带正负号）)
+- [优势归一化：](#优势归一化：)
+- [损失计算：response-level还是token-level](#损失计算：response-level还是token-level)
+- [幻觉](#幻觉)
+- [奖励模型的设计](#奖励模型的设计)
+- [单奖励与多奖励](#单奖励与多奖励)
+- [阿里：“目标”（序列级）和“手段”（token级）之间的不匹配](#阿里：“目标”（序列级）和“手段”（token级）之间的不匹配)
+- [RL是否真能超越base_model？](#RL是否真能超越base_model?)
+- [RL能让模型学会全新的推理模式，实现"能力扩展"](#RL能让模型学会全新的推理模式，实现 "能力扩展")
+- [从离散的token序列转向连续的注意力分布](#从离散的token序列转向连续的注意力分布)
+- [mid-training中训练：领域指数的重要性](#mid-training中训练：领域指数的重要性)
+- [RL与SFT](#RL与SFT)
+- [RL训练(Scaling_Laws)](#RL训练(Scaling_Laws))
+- [多模态](#多模态)
+- [稀疏奖励](#稀疏奖励)
+- [蒸馏](#蒸馏)
+- [策略空间非凸](#策略空间非凸)
+- [训练推理的不一致](#训练推理的不一致)
+
+## 未分类
 * [TODOStatistical Reinforcement Learning in the Real World: A Survey of  Challenges and Future Directions]()
 
   全面综述：RL在现实世界落地的未来方向
@@ -191,7 +230,7 @@
 
 
 
-## 从幅度(永远 ≥ 0)到方向（带正负号）
+## 从幅度(永远≥0)到方向（带正负号）
 - 方向信息就藏在正负号里
 ### reasoning direction: pointing from base to RLVR distribution
 * [On the Direction of RLVR Updates for LLM Reasoning: Identification and Exploitation]()
@@ -253,7 +292,7 @@
   
   【对整个 response 进行裁剪】
 
-## RL是否真能超越base model？
+## RL是否真能超越base_model？
 * [ Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://github.com/ztaoing/DeepRL_Steps/blob/main/arxiv/Does%20Reinforcement%20Learning%20Really%20Incentivize%20Reasoning%20Capacity%20in%20LLMs%20Beyond%20the%20Base%20Model.pdf)
 
   强化学习是否真的在Llms中激发了超出基础模型的推理能力?
@@ -261,14 +300,14 @@
 * [On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models](https://github.com/ztaoing/DeepRL_Steps/blob/main/arxiv/On%20the%20Interplay%20of%20Pre-Training%2C%20Mid-Training%2C%20and%20RL%20on%20Reasoning%20Language%20Models.pdf)
 
   预训练（Pre-Training）、中期训练（Mid-Training）和基于强化学习的后训练（RL Post-Training）
-## RL 能让模型学会全新的推理模式，实现 "能力扩展"
+## RL能让模型学会全新的推理模式，实现 "能力扩展"
 * [RL Grokking Recipe: How Does RL Unlock and Transfer New Algorithms in LLMs?]()
 
 ## 从离散的token序列转向连续的注意力分布
 * [Reinforced Attention Learning (RAL)]()
 
 
-## mid-training 中训练：领域指数的重要性
+## mid-training中训练：领域指数的重要性
 * [OctoThinker: Mid-training Incentivizes Reinforcement Learning Scaling]()
 
   爬坡似的接触特定的领域数据：基础领域知识-》专业领域知识
@@ -288,7 +327,7 @@
 * [TODO主权重：LIFT the Veil for the Truth: Principal Weights Emerge after Rank Reduction for Reasoning-Focused Supervised Fine-Tuning]()
 
 
-## RL训练(Scaling Laws)
+## RL训练(Scaling_Laws)
 * [The Art of Scaling Reinforcement Learning Compute for LLMs](https://github.com/ztaoing/DeepRL_Steps/blob/main/arxiv/The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.pdf)
 
   RL 的 scaling 到底有没有规律可循？
