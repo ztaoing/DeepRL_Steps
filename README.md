@@ -453,7 +453,12 @@
 ### 大模型评估
 * [1-常用大模型评估指标](https://www.hiascend.com/developer/courses/detail/1872202813553147905)
 * [2-基于C-Eval的大模型性能评估](https://www.hiascend.com/developer/courses/detail/1915237566367830017)
-
+## 目录
+- [veRL](#veRL)
+- [megatron (猛猿)](#megatron (猛猿))
+- [Ray](#Ray)
+- [vLLM](#vLLM)
+- [pytorch](#pytorch)
 ##  训练与推理
 
 * [推理框架的切换成本,降低RL训推共卡开销：SGLang/vLLM的无缝切换实现与分析](https://zhuanlan.zhihu.com/p/2002748926185469778)
